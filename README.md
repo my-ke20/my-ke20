@@ -1,7 +1,7 @@
 [README(2).md](https://github.com/user-attachments/files/26646710/README.2.md)
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=180&section=header&text=Michael%20Otieno%20Odhiambo&fontSize=40&fontColor=ffffff&fontAlignY=42&desc=%E2%9A%99%EF%B8%8F%20Embedded%20Systems%20%7C%20%F0%9F%8E%AE%20Code%20Enthusiast%20%7C%20%F0%9F%96%A5%EF%B8%8F%20Hardware%20x%20Software&descSize=15&descAlignY=65&descColor=d8b4fe" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=180&section=header&text=Mikey&fontSize=40&fontColor=ffffff&fontAlignY=42&desc=%E2%9A%99%EF%B8%8F%20Embedded%20Systems%20%7C%20%F0%9F%8E%AE%20Code%20Enthusiast%20%7C%20%F0%9F%96%A5%EF%B8%8F%20Hardware%20x%20Software&descSize=15&descAlignY=65&descColor=d8b4fe" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=A855F7&center=true&vCenter=true&width=650&lines=+Hello%2C+World!+%F0%9F%91%BE;Embedded+Systems+%7C+Arduino+%7C+Python;Hardware+that+thinks%2C+code+that+moves;Always+tinkering%2C+never+done+%F0%9F%94%A7;Let%27s+build+something+awesome+together!)](https://git.io/typing-svg)
 
