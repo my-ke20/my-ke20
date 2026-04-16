@@ -9,7 +9,7 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=my-ke20&color=a855f7&style=for-the-badge&label=PROFILE+VIEWS)
 &nbsp;
-[![GitHub followers](https://img.shields.io/github/followers/my-ke20?style=for-the-badge&color=a855f7&labelColor=1a1a2e&label=FOLLOWERS)](https://github.com/my-ke20)
+
 
 </div>
 
